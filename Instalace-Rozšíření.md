@@ -14,6 +14,6 @@ Snažím se zjistit jaký je mezi nimi rozdíl a kterou mám nainstalovat.
 
 Obrázek
 
-![vqmod ukázka](https://images.app.goo.gl/eR9cwzinyAYEQs6U7)
+![vqmod ukázka](https://monirblog.files.wordpress.com/2016/01/vqmod.jpg)
 
 
