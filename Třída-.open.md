@@ -27,14 +27,10 @@ Tady bude javascript:
 Tady dám php-ko:
 
 ```php
-	<div class="obrazek">
-		<figure class="post-thumbnail">
 			<?php 
 				$nazev = get_the_title($post->ID);
 				the_post_thumbnail('post-thumbnail', ['class' => 'img-responsive', 'title' => $nazev]); 
 			?>
-		</figure>
-	</div><!-- .obrazek -->
 ```
 
 A ještě SQL example:
